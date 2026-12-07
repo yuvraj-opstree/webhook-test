@@ -1,2 +1,2 @@
-Manifest of BPService with id 43 is generated successfully
+Manifest of BPServiceEnv with id 29 is generated successfully
  
