@@ -1,0 +1,10 @@
+Applied_by:
+  user_email: opstree@opstree.com
+  user_name: Super Admin
+kind: BPApplicationServiceEnvJobTemplate
+metadata:
+  application_env: mid-era
+  service: shallow-cloning-vm
+spec:
+  job_code: non_ms_build
+version: api/v1
