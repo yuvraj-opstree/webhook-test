@@ -2,3 +2,4 @@ Manifest of BPApplicationServiceEnvJobTemplate with id 29 is generated successfu
  cd app/
 cd ls pwd
 o
+lp
